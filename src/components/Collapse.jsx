@@ -8,7 +8,7 @@ function Collapse({ title, content }) {
     <div className="collapse">
       <button className="collapse-header" onClick={() => setOpen(!open)}>
         {title}
-        <span className={open ? 'arrow open' : 'arrow'}>⌄</span>
+        <span className={open ? 'arrow open' : 'arrow'}></span>
       </button>
       {open && <div className="collapse-content">{content}</div>}
     </div>
