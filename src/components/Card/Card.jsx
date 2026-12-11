@@ -1,11 +1,12 @@
+import { Link } from 'react-router-dom'
 import './Card.scss'
 
-function Card({ title, cover }) {
+function Card({ id, title, cover }) {
   return (
-    <a href="#" className="card">
+    <Link to={`/logement/${id}`} className="card">
       <img src={cover} alt={title} />
       <h2>{title}</h2>
-    </a>
+    </Link>
   )
 }
 
