@@ -1,0 +1,14 @@
+.housing-collapses {
+  display: flex;
+  gap: 80px;
+
+  .collapse {
+    flex: 1;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+}
