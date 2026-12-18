@@ -10,10 +10,6 @@ function Home() {
     <div className="home">
       <Banner image={housings[0].cover} title="Chez vous, partout et ailleurs" />
       <Gallery housings={housings} />
-      {/* pour tester les composants, a enlever plus tard */}
-      {/* <Slider pictures={housings[0].pictures} />
-      <HousingInfo logement={housings[0]} />
-      <Collapse title="Description" content={housings[0].description} /> */}
     </div>
   )
 }
