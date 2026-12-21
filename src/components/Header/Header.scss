@@ -24,3 +24,19 @@ header {
     }
   }
 }
+
+@media (max-width: 768px) {
+  header {
+    padding: 20px;
+
+    img {
+      height: 47px;
+    }
+
+    nav a {
+      margin-left: 15px;
+      font-size: 12px;
+      text-transform: uppercase;
+    }
+  }
+}

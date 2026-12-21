@@ -12,3 +12,10 @@
     list-style: none;
   }
 }
+
+@media (max-width: 768px) {
+  .housing-collapses {
+    flex-direction: column;
+    gap: 0;
+  }
+}

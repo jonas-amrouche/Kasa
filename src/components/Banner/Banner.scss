@@ -26,3 +26,19 @@
     font-weight: 600;
   }
 }
+
+@media (max-width: 768px) {
+  .banner {
+    height: 111px;
+    border-radius: 10px;
+
+    &::before {
+      border-radius: 10px;
+    }
+
+    p {
+      font-size: 24px;
+      padding: 0 20px;
+    }
+  }
+}

@@ -39,3 +39,23 @@
     border-radius: 0 0 5px 5px;
   }
 }
+
+@media (max-width: 768px) {
+  .collapse {
+    .collapse-header {
+      font-size: 13px;
+      padding: 8px 15px;
+    }
+
+    .arrow {
+      width: 8px;
+      height: 8px;
+      border-width: 2px;
+    }
+
+    .collapse-content {
+      font-size: 12px;
+      padding: 15px;
+    }
+  }
+}
